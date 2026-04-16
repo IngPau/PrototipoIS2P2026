@@ -37,7 +37,7 @@ namespace Capa_Vista_Mant_UDM
             this.navegador1.IPkId_Aplicacion = 0;
             this.navegador1.IPkId_Modulo = 0;
             this.navegador1.Location = new System.Drawing.Point(4, 4);
-            this.navegador1.Margin = new System.Windows.Forms.Padding(5, 5, 5, 5);
+            this.navegador1.Margin = new System.Windows.Forms.Padding(5);
             this.navegador1.Name = "navegador1";
             this.navegador1.SAlias = null;
             this.navegador1.SEtiquetas = null;
@@ -53,7 +53,7 @@ namespace Capa_Vista_Mant_UDM
             this.Controls.Add(this.navegador1);
             this.Margin = new System.Windows.Forms.Padding(3, 2, 3, 2);
             this.Name = "Frm_UDM";
-            this.Text = "Unidades De Medida";
+            this.Text = "MANTENIMIENTO VENDEDORES";
             this.ResumeLayout(false);
 
         }

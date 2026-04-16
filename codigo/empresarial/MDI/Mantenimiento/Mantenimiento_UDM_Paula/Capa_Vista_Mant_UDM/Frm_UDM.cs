@@ -29,17 +29,23 @@ namespace Capa_Vista_Mant_UDM
             };
 
             string[] columnas = {
-     "Tbl_Unidad_Medida",
-     "Pk_Id_Unidad_Medida",
-     "Nombre_Unidad_Medida",
-     "Abreviatura_Unidad_Medida"
+     "vendedores",
+     "codigo_vendedor",
+     "nombre_vendedor",
+     "direccion_vendedor",
+     "telefono_vendedor",
+     "nit_vendedor",
+     "estatus_vendedor"
 
  };
 
             string[] sEtiquetas = {
-    "ID",
-     "Nombre Unidad de Medida",
-     "Abreviatura"
+     "ID",
+     "Nombre de Vendedor",
+     "Direccion",
+     "Telefono",
+     "NIT",
+     "Estatus Vendedor"
  };
 
 
